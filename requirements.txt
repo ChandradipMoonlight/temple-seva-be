@@ -1,0 +1,42 @@
+# Core Framework
+fastapi[standard]
+python-multipart
+
+# Database
+sqlalchemy
+sqlmodel
+alembic
+psycopg2-binary
+
+# Validation & Settings
+pydantic
+pydantic-settings
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# OCR & Storage
+google-cloud-vision
+boto3
+supabase
+pillow
+
+# Excel & Data Processing
+openpyxl
+pandas
+
+# Cache & Message Queue
+redis
+aio-pika
+celery
+
+# FSM & Streaming
+websockets
+python-statemachine
+
+# Email
+aiosmtplib
+
+# Utilities
+python-dateutil
